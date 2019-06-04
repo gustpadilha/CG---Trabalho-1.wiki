@@ -1,9 +1,9 @@
 # Trabalho CG
 
 ## Integrantes:
-Bruno Veiga - 743514
-Lucas Andrade Costa - 743563
-Gustavo Padilha - 727297
+* Bruno Veiga - 743514
+* Lucas Andrade Costa - 743563
+* Gustavo Padilha - 727297
 
 Para esse trabalho foi usda a biblioteca Three.js: https://threejs.org/
 
